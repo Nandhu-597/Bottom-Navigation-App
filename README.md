@@ -1,16 +1,41 @@
-# Bottom-Navigation-App
+🧭 Bottom Navigation App
 
-A new Flutter project.
+A simple Flutter application with three screens — Home, Tasks, and Profile — navigated using a Bottom Navigation Bar.
+This project was built as part of Task L3-B to demonstrate multi-screen navigation in Flutter using a clean and minimal UI.
 
-## Getting Started
+📱 Features
 
-This project is a starting point for a Flutter application.
+🏠 Home Screen – Displays a welcome message.
 
-A few resources to get you started if this is your first Flutter project:
+✅ Tasks Screen – Shows a simple task list using ListView.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+👤 Profile Screen – Displays user information with basic icons.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+🔄 Bottom Navigation Bar – Switch easily between the three screens.
+
+🧪 Widget Test – Includes a working test file that verifies navigation between all screens.
+
+🧩 Project Structure
+lib/
+ ├─ main.dart
+ ├─ screens/
+ │   ├─ home_screen.dart
+ │   ├─ tasks_screen.dart
+ │   └─ profile_screen.dart
+test/
+ └─ widget_test.dart
+
+🚀 Getting Started
+1️⃣ Clone the repository
+git clone To https://github.com/Nandhu-597/Bottom-Navigation-App
+
+cd bottom_navigation_app
+
+2️⃣ Get dependencies
+flutter pub get
+
+3️⃣ Run the app
+flutter run
+
+4️⃣ Run the tests
+flutter test
