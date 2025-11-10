@@ -1,4 +1,4 @@
-# bottom_navigation_app
+# Bottom-Navigation-App
 
 A new Flutter project.
 
